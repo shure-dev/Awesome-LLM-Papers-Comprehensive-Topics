@@ -398,6 +398,7 @@
 | Awesome Repo, VLM | awesome-vlm-architectures | [GitHub](https://github.com/gokayfem/awesome-vlm-architectures) |  |
 | Awesome Repo, Survey | LLMSurvey | [GitHub](https://github.com/RUCAIBox/LLMSurvey) |  |
 | Awesome Repo, Robot | Awesome-LLM-Robotics | [GitHub](https://github.com/GT-RIPL/Awesome-LLM-Robotics) |  |
+| Awesome Repo, Robot | Awesome Embodied AI | [GitHub](https://github.com/fendouai/awesome-embodied-ai) |  |
 | Awesome Repo, Reasoning | Awesome LLM Reasoning | [GitHub](https://github.com/atfortes/Awesome-LLM-Reasoning) |  |
 | Awesome Repo, Reasoning | Awesome-Reasoning-Foundation-Models | [GitHub](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models) |  |
 | Awesome Repo, RLHF, Reinforcement-Learning | Awesome RLHF (RL with Human Feedback) | [GitHub](https://github.com/opendilab/awesome-RLHF) |  |
